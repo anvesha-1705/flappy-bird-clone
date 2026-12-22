@@ -1,0 +1,21 @@
+# ninja log v6
+6	364	8171733695180522	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	4be8dcdb10d63f6
+6	364	8171733695180522	C:/Users/paras/FlappyBird/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	4be8dcdb10d63f6
+365	38566	8171734077902122	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	452a891d1549c3bc
+365	38566	8171734077902122	C:/Users/paras/FlappyBird/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	452a891d1549c3bc
+38566	39264	8171734078112667	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	6f84165b0b514874
+38566	39264	8171734078112667	C:/Users/paras/FlappyBird/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	6f84165b0b514874
+39265	39715	8171734089229197	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	1e64e5a9444e3cd
+39265	39715	8171734089229197	C:/Users/paras/FlappyBird/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	1e64e5a9444e3cd
+39716	40001	8171734092264143	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	240e47be1d6fd2d6
+39716	40001	8171734092264143	C:/Users/paras/FlappyBird/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	240e47be1d6fd2d6
+40001	40343	8171734095718333	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	bd25c845ae9ab03d
+40001	40343	8171734095718333	C:/Users/paras/FlappyBird/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	bd25c845ae9ab03d
+40344	40619	8171734098490526	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	e9cd82a2bab35764
+40344	40619	8171734098490526	C:/Users/paras/FlappyBird/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	e9cd82a2bab35764
+40619	40916	8171734101451722	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	762261d645db0d66
+40619	40916	8171734101451722	C:/Users/paras/FlappyBird/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	762261d645db0d66
+40917	41576	8171734107636148	CMakeFiles/sfml-populate-complete	3834f59558ddad25
+40917	41576	8171734107636148	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	3834f59558ddad25
+40917	41576	8171734107636148	C:/Users/paras/FlappyBird/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete	3834f59558ddad25
+40917	41576	8171734107636148	C:/Users/paras/FlappyBird/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	3834f59558ddad25

@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/paras/FlappyBird/build",
+  "command": "C:\\mingw64\\mingw64\\bin\\gcc.exe -DSB_CONFIG_UNITY -IC:/Users/paras/FlappyBird/build/_deps/sheenbidi-src/Headers -IC:/Users/paras/FlappyBird/build/_deps/sheenbidi-src/Source -w -o _deps\\sheenbidi-build\\CMakeFiles\\SheenBidi.dir\\Source\\SheenBidi.c.obj -c C:\\Users\\paras\\FlappyBird\\build\\_deps\\sheenbidi-src\\Source\\SheenBidi.c",
+  "file": "C:\\Users\\paras\\FlappyBird\\build\\_deps\\sheenbidi-src\\Source\\SheenBidi.c",
+  "output": "_deps\\sheenbidi-build\\CMakeFiles\\SheenBidi.dir\\Source\\SheenBidi.c.obj"
+}
+]
